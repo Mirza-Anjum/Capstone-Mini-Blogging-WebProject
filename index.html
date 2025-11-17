@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>5⃣ Capstone MiniBlogging Webpage🔗</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+    <h1>Capstone Mini Blogger💻</h1>
+    <p>Make posts with optional image URL. Data stored locally. Responsive & lazy images.</p>
+  </header>
+
+  <main class="wrap" id="app">
+    <!-- Compose card -->
+    <section class="card" aria-labelledby="compose-title">
+      <h2 id="compose-title">Create a Post</h2>
+
+      <form id="postForm" novalidate>
+        <label for="title">Title</label>
+        <input id="title" type="text" required placeholder="Post title" maxlength="100" />
+
+        <label for="body">Body</label>
+        <textarea id="body" placeholder="Write something..." required maxlength="2000"></textarea>
+
+        <label for="image">Image URL (optional)</label>
+        <input id="image" type="url" placeholder="https://example.com/photo.webp" />
+
+        <div class="controls" style="margin-top:.6rem">
+          <button class="btn" type="submit">Publish</button>
+          <button class="btn secondary" type="button" id="clearAll">Clear All</button>
+          <input id="search" type="text" placeholder="Search posts..." aria-label="Search posts" style="flex:1;min-width:160px;padding:.55rem;border-radius:8px;border:1px solid #e7edf7" />
+        </div>
+      </form>
+
+      <p style="margin-top:.6rem;color:var(--muted);font-size:0.9rem">
+        Tip: Use a .webp image for better performance. If image doesn't load, check URL or leave blank.
+      </p>
+    </section>
+
+    <!-- Feed card -->
+    <section class="card feed" aria-labelledby="feed-title">
+      <h2 id="feed-title">Recent Posts</h2>
+      <div id="postsContainer" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <footer>
+    Built for Task 5 • Responsive • Stores posts in browser localStorage
+    <br>
+    <b>MIRZA ANJUM</b>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
